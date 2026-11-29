@@ -1,0 +1,1 @@
+package ru.oivt.rectanglegui.ui;
